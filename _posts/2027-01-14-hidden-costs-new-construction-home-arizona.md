@@ -159,7 +159,7 @@ Choose a local buyer's agent who works new construction regularly, registers wit
 
 ## Thinking about a new build this year?
 
-We've helped buyers through builder contracts in **San Tan Valley and Queen Creek for 21 years**. Before your first model-home visit, **call us at (602) 842-3081** and we'll pull the real all-in numbers for the communities on your list.
+We've helped buyers through builder contracts in **San Tan Valley and Queen Creek for 21 years**. Before your first model-home visit, **call or text us at (602) 842-3081** and we'll pull the real all-in numbers for the communities on your list.
 
 *Rebecca Kallhoff Team | RE/MAX Premier · (602) 842-3081*
 

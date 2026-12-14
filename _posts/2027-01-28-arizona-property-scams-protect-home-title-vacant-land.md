@@ -123,7 +123,7 @@ Hire a local listing agent who verifies seller identity, prices against nearby n
 
 ## Own land or a second home here?
 
-If you own property in **San Tan Valley or Queen Creek** and live elsewhere, we're happy to be your local eyes. **Call (602) 842-3081** and we'll walk you through the alerts and check your parcel with you.
+If you own property in **San Tan Valley or Queen Creek** and live elsewhere, we're happy to be your local eyes. **Call or text (602) 842-3081** and we'll walk you through the alerts and check your parcel with you.
 
 *Rebecca Kallhoff Team | RE/MAX Premier · (602) 842-3081*
 
