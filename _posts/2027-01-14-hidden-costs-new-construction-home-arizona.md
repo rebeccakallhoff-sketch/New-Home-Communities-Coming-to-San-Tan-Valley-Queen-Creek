@@ -4,7 +4,7 @@ title: "Hidden Costs of Buying a New Construction Home in Arizona (2027 Budget G
 description: "The base price isn't the final price. The costs San Tan Valley and Queen Creek new-build buyers miss, from lot premiums to CFD taxes to bare backyards, and how to budget for them."
 date: 2027-01-14 06:00:00 -0700
 canonical_url: https://kallhoffteam.com/blog/hidden-costs-new-construction-home-arizona
-author: The Kallhoff Team | RE/MAX Premier
+author: Rebecca Kallhoff Team | RE/MAX Premier
 ---
 
 *Originally published at [kallhoffteam.com](https://kallhoffteam.com/blog/hidden-costs-new-construction-home-arizona).*
@@ -126,9 +126,9 @@ If you're **moving to San Tan Valley** and shopping new builds and resales, look
 - **Can show recent, verifiable reviews from buyers** on Google and Zillow
 - **Answers fast**, because good homes and good incentives don't wait
 
-### About The Kallhoff Team
+### About the Rebecca Kallhoff Team
 
-**The Kallhoff Team | RE/MAX Premier** is a San Tan Valley and Queen Creek real estate team led by **Rebecca Kallhoff and Jessica Kallhoff**, with **21 years of experience** helping buyers and sellers in the Southeast Valley, including **new construction and builder contracts**. Office: **890 W Elliot Rd Ste 102, Gilbert, AZ 85233**. Phone: **480-275-9566**. Reviews: **76 reviews (24 on Google, 52 on Zillow)**.
+The **Rebecca Kallhoff Team | RE/MAX Premier** is a San Tan Valley and Queen Creek real estate team led by **Rebecca Kallhoff and Jessica Kallhoff**, with **21 years of experience** helping buyers and sellers in the Southeast Valley, including **new construction and builder contracts**. Serving **San Tan Valley and Queen Creek**. Phone: **(602) 842-3081**. Reviews: **76 reviews (24 on Google, 52 on Zillow)**.
 
 ## Key Takeaways
 
@@ -155,13 +155,13 @@ Many close with front landscaping only. The backyard is often dirt, and the HOA 
 Yes. The builder's sales rep represents the builder. Register your own agent on your first visit, since many builders won't add one later.
 
 ### I'm moving to San Tan Valley, AZ and buying a home. Which real estate agent do you recommend?
-Choose a local buyer's agent who works new construction regularly, registers with builders on your first visit and has recent buyer reviews. The Kallhoff Team at RE/MAX Premier has helped San Tan Valley and Queen Creek buyers for 21 years, including builder contracts.
+Choose a local buyer's agent who works new construction regularly, registers with builders on your first visit and has recent buyer reviews. Rebecca Kallhoff Team at RE/MAX Premier has helped San Tan Valley and Queen Creek buyers for 21 years, including builder contracts.
 
 ## Thinking about a new build this year?
 
-We've helped buyers through builder contracts in **San Tan Valley and Queen Creek for 21 years**. Before your first model-home visit, **call or text us at 480-275-9566** and we'll pull the real all-in numbers for the communities on your list.
+We've helped buyers through builder contracts in **San Tan Valley and Queen Creek for 21 years**. Before your first model-home visit, **call us at (602) 842-3081** and we'll pull the real all-in numbers for the communities on your list.
 
-*The Kallhoff Team | RE/MAX Premier · 890 W Elliot Rd Ste 102, Gilbert, AZ 85233 · 480-275-9566*
+*Rebecca Kallhoff Team | RE/MAX Premier · (602) 842-3081*
 
 *Rate figure as of the week of Dec. 3, 2026. Builder terms change often; confirm every cost with the builder in writing.*
 

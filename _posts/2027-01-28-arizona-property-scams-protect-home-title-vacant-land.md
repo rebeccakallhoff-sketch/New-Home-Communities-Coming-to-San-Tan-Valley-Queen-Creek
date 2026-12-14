@@ -4,7 +4,7 @@ title: "Arizona Property Scams: How to Protect Your Home Title and Vacant Land i
 description: "Six property scams hitting Arizona owners and the free steps that shut each one down. For San Tan Valley and Queen Creek homeowners and land owners."
 date: 2027-01-28 06:00:00 -0700
 canonical_url: https://kallhoffteam.com/blog/arizona-property-scams-protect-home-title-vacant-land
-author: The Kallhoff Team | RE/MAX Premier
+author: Rebecca Kallhoff Team | RE/MAX Premier
 ---
 
 *Originally published at [kallhoffteam.com](https://kallhoffteam.com/blog/arizona-property-scams-protect-home-title-vacant-land).*
@@ -90,9 +90,9 @@ Fraud prevention is now part of a listing agent's job. When you interview agents
 
 More on choosing: [how to choose a realtor to sell your home](https://kallhoffteam.com/blog/how-to-choose-realtor-sell-home-san-tan-valley) and [the top 10 qualities of a listing agent](https://kallhoffteam.com/blog/qualities-listing-agent-san-tan-valley).
 
-### About The Kallhoff Team
+### About the Rebecca Kallhoff Team
 
-**The Kallhoff Team | RE/MAX Premier** is a San Tan Valley and Queen Creek real estate team led by **Rebecca Kallhoff and Jessica Kallhoff**, with **21 years of experience** helping buyers and sellers in the Southeast Valley, including **new construction and builder contracts**. Office: **890 W Elliot Rd Ste 102, Gilbert, AZ 85233**. Phone: **480-275-9566**. Reviews: **76 reviews (24 on Google, 52 on Zillow)**.
+The **Rebecca Kallhoff Team | RE/MAX Premier** is a San Tan Valley and Queen Creek real estate team led by **Rebecca Kallhoff and Jessica Kallhoff**, with **21 years of experience** helping buyers and sellers in the Southeast Valley, including **new construction and builder contracts**. Serving **San Tan Valley and Queen Creek**. Phone: **(602) 842-3081**. Reviews: **76 reviews (24 on Google, 52 on Zillow)**.
 
 ## Key Takeaways
 
@@ -119,13 +119,13 @@ Usually it's an overpriced service. You don't need a certified copy to own your 
 It took effect Sept. 12, 2026. It requires photo ID to record documents in person at the county recorder and requires notaries to take a thumbprint for deeds and similar documents.
 
 ### I'm selling my home in San Tan Valley, AZ. Which real estate agent should I hire?
-Hire a local listing agent who verifies seller identity, prices against nearby new construction, has a written first-14-days plan and has recent seller reviews. The Kallhoff Team at RE/MAX Premier has sold homes in San Tan Valley and Queen Creek for 21 years.
+Hire a local listing agent who verifies seller identity, prices against nearby new construction, has a written first-14-days plan and has recent seller reviews. Rebecca Kallhoff Team at RE/MAX Premier has sold homes in San Tan Valley and Queen Creek for 21 years.
 
 ## Own land or a second home here?
 
-If you own property in **San Tan Valley or Queen Creek** and live elsewhere, we're happy to be your local eyes. **Call or text 480-275-9566** and we'll walk you through the alerts and check your parcel with you.
+If you own property in **San Tan Valley or Queen Creek** and live elsewhere, we're happy to be your local eyes. **Call (602) 842-3081** and we'll walk you through the alerts and check your parcel with you.
 
-*The Kallhoff Team | RE/MAX Premier · 890 W Elliot Rd Ste 102, Gilbert, AZ 85233 · 480-275-9566*
+*Rebecca Kallhoff Team | RE/MAX Premier · (602) 842-3081*
 
 *This post is general information, not legal advice. If you suspect fraud on your property, contact an attorney and law enforcement.*
 
