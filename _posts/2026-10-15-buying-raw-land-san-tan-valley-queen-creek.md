@@ -4,7 +4,7 @@ title: "Buying Raw Land in San Tan Valley and Queen Creek: The 2026 Due Diligenc
 description: "Before you buy vacant land in San Tan Valley or Queen Creek: verify the seller, water and well rules in the Pinal AMA, septic, access, earth fissures and title insurance."
 date: 2026-10-15 06:00:00 -0700
 canonical_url: https://kallhoffteam.com/blog/buying-raw-land-san-tan-valley-queen-creek
-author: The Kallhoff Team | RE/MAX Premier
+author: Rebecca Kallhoff Team | RE/MAX Premier
 ---
 
 *Originally published at [kallhoffteam.com](https://kallhoffteam.com/blog/buying-raw-land-san-tan-valley-queen-creek).*
@@ -125,6 +125,6 @@ We strongly recommend it. An owner's policy protects you if a forged deed or hid
 
 Send us the parcel number before you make an offer. We'll check zoning, water, access and the seller's story, and tell you straight whether it's worth pursuing.
 
-**The Kallhoff Team | RE/MAX Premier**
-📞 **480-275-9566** · 🌐 **kallhoffteam.com**
-890 W Elliot Rd Ste 102, Gilbert, AZ 85233
+**Rebecca Kallhoff Team | RE/MAX Premier**
+📞 **(602) 842-3081** · 🌐 **kallhoffteam.com**
+Serving San Tan Valley and Queen Creek

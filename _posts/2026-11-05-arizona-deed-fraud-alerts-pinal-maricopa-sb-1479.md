@@ -4,7 +4,7 @@ title: "Arizona Deed Fraud Alerts Compared: How San Tan Valley and Queen Creek O
 description: "Compare Arizona's 4 free deed fraud alerts (ERAS, Pinal Recording Notification, Maricopa Title Alert, Pinal PAL) and what SB 1479 changed for San Tan Valley and Queen Creek owners."
 date: 2026-11-05 06:00:00 -0700
 canonical_url: https://kallhoffteam.com/blog/arizona-deed-fraud-alerts-pinal-maricopa-sb-1479
-author: The Kallhoff Team | RE/MAX Premier
+author: Rebecca Kallhoff Team | RE/MAX Premier
 ---
 
 *Originally published at [kallhoffteam.com](https://kallhoffteam.com/blog/arizona-deed-fraud-alerts-pinal-maricopa-sb-1479).*
@@ -131,6 +131,6 @@ Yes. Since September 2026, SB 1479 requires a valid government photo ID to recor
 
 Send us your address and we'll tell you which county you're in, pull your APN and walk you through every alert. No cost, no obligation. It's what neighbors do.
 
-**The Kallhoff Team | RE/MAX Premier**
-📞 **480-275-9566** · 🌐 **kallhoffteam.com**
-890 W Elliot Rd Ste 102, Gilbert, AZ 85233
+**Rebecca Kallhoff Team | RE/MAX Premier**
+📞 **(602) 842-3081** · 🌐 **kallhoffteam.com**
+Serving San Tan Valley and Queen Creek

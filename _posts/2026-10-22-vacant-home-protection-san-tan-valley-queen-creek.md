@@ -4,7 +4,7 @@ title: "Leaving a Home Vacant in San Tan Valley or Queen Creek? How to Protect I
 description: "Snowbird, inherited or between-moves home sitting empty? Protect it from deed fraud and squatters, check your insurance vacancy clause, and use Arizona's new SB 1426 squatter law."
 date: 2026-10-22 06:00:00 -0700
 canonical_url: https://kallhoffteam.com/blog/vacant-home-protection-san-tan-valley-queen-creek
-author: The Kallhoff Team | RE/MAX Premier
+author: Rebecca Kallhoff Team | RE/MAX Premier
 ---
 
 *Originally published at [kallhoffteam.com](https://kallhoffteam.com/blog/vacant-home-protection-san-tan-valley-queen-creek).*
@@ -120,6 +120,6 @@ No. That's a myth. Adverse possession in Arizona generally requires years of con
 
 Tell us the address and your timeline. We'll help you set up the alerts, share trusted local house-watch and property management contacts, and give you a no-pressure market evaluation if selling might make more sense.
 
-**The Kallhoff Team | RE/MAX Premier**
-📞 **480-275-9566** · 🌐 **kallhoffteam.com**
-890 W Elliot Rd Ste 102, Gilbert, AZ 85233
+**Rebecca Kallhoff Team | RE/MAX Premier**
+📞 **(602) 842-3081** · 🌐 **kallhoffteam.com**
+Serving San Tan Valley and Queen Creek

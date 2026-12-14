@@ -4,7 +4,7 @@ title: "Deed Fraud and Vacant Land in San Tan Valley and Queen Creek: How the Sc
 description: "Vacant land is the #1 target for seller impersonation fraud. How the scam works in Pinal and Maricopa County, the red flags, and 3 free Arizona alerts that stop it."
 date: 2026-10-29 06:00:00 -0700
 canonical_url: https://kallhoffteam.com/blog/deed-fraud-vacant-land-san-tan-valley-queen-creek
-author: The Kallhoff Team | RE/MAX Premier
+author: Rebecca Kallhoff Team | RE/MAX Premier
 ---
 
 *Originally published at [kallhoffteam.com](https://kallhoffteam.com/blog/deed-fraud-vacant-land-san-tan-valley-queen-creek).*
@@ -134,6 +134,6 @@ It closes one gap. Since September 2026, anyone recording a deed in person must 
 
 We'll look up your parcel with you, confirm the records match, and walk you through the three alerts in one short call. If you're thinking of selling land or a vacant home, we'll handle verification the right way from day one.
 
-**The Kallhoff Team | RE/MAX Premier**
-📞 **480-275-9566** · 🌐 **kallhoffteam.com**
-890 W Elliot Rd Ste 102, Gilbert, AZ 85233
+**Rebecca Kallhoff Team | RE/MAX Premier**
+📞 **(602) 842-3081** · 🌐 **kallhoffteam.com**
+Serving San Tan Valley and Queen Creek
